@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://tahabilder.com"><img src="https://img.shields.io/badge/tahabilder.com-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Website"/></a>
-  <a href="https://linkedin.com/in/tahabilder"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://linkedin.com/in/atahabilder1"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://scholar.google.com/citations?user=RzSbIO4AAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar"/></a>
   <a href="https://orcid.org/0000-0002-9555-6727"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/></a>
   <a href="https://kaggle.com/aniktahabilder"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
