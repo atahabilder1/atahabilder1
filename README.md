@@ -24,14 +24,12 @@
   Securing <b>blockchains</b>, <b>smart contracts</b> and <b>internet infrastructure</b> with static analysis, zero-knowledge proofs and <b>agentic AI</b>.
 </p>
 
-<table width="100%">
-<tr>
-<td width="25%" align="center">🎓<br><b>Ph.D. Candidate</b><br><sub>Wayne&nbsp;State&nbsp;University<br>GPA&nbsp;3.93</sub></td>
-<td width="25%" align="center">📄<br><a href="https://scholar.google.com/citations?user=RzSbIO4AAAAJ"><b>32 Publications</b></a><br><sub>442&nbsp;citations<br>h-index&nbsp;12&nbsp;·&nbsp;i10-index&nbsp;15</sub></td>
-<td width="25%" align="center">🏆<br><b>Best Paper Award</b><br><sub>ICONCS&nbsp;2020<br>Cyber&nbsp;Security&nbsp;&&nbsp;Computer&nbsp;Science</sub></td>
-<td width="25%" align="center">👨‍🏫<br><b>Instructor of Record</b><br><sub>Wayne&nbsp;State&nbsp;University<br>CSC&nbsp;4710&nbsp;·&nbsp;CSC&nbsp;3020</sub></td>
-</tr>
-</table>
+<a href="https://scholar.google.com/citations?user=RzSbIO4AAAAJ">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/glance-dark.svg">
+  <img src="assets/glance-light.svg" width="100%" alt="At a glance: Ph.D. Candidate at Wayne State University (GPA 3.93) · 32 publications, 442 citations, h-index 12 · Best Paper Award, ICONCS 2020 · Instructor of Record, CSC 4710 and CSC 3020">
+</picture>
+</a>
 
 ---
 
