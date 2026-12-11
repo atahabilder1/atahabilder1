@@ -73,10 +73,10 @@
 
 <table width="100%">
 <tr><th align="left">Degree</th><th align="left">Institution</th><th align="center">GPA</th><th align="right">Years</th></tr>
-<tr><td><b>Ph.D. in Computer Science</b><br><sub>Advisor: Prof. Shiyong Lu</sub></td><td>Wayne State University, Detroit, MI</td><td align="center">3.93</td><td align="right">2021&nbsp;–&nbsp;Present</td></tr>
-<tr><td><b>M.Sc. in Computer Science</b></td><td>Wayne State University, Detroit, MI</td><td align="center">3.93</td><td align="right">2021&nbsp;–&nbsp;2024</td></tr>
-<tr><td><b>M.Sc. in Technology</b></td><td>Western Carolina University, NC</td><td align="center">4.00</td><td align="right">2018&nbsp;–&nbsp;2020</td></tr>
-<tr><td><b>B.Sc. in Electrical & Electronic Engineering</b></td><td>Pabna University of Science & Technology, Bangladesh</td><td align="center">3.24</td><td align="right">2012&nbsp;–&nbsp;2016</td></tr>
+<tr><td><b>Ph.D. in Computer Science</b><br><sub>Advisor: Prof. Shiyong Lu</sub></td><td>Wayne State University, Detroit, MI</td><td align="center">3.93</td><td align="right">2021&nbsp;–&#8288;&nbsp;Present</td></tr>
+<tr><td><b>M.Sc. in Computer Science</b></td><td>Wayne State University, Detroit, MI</td><td align="center">3.93</td><td align="right">2021&nbsp;–&#8288;&nbsp;2024</td></tr>
+<tr><td><b>M.Sc. in Technology</b></td><td>Western Carolina University, NC</td><td align="center">4.00</td><td align="right">2018&nbsp;–&#8288;&nbsp;2020</td></tr>
+<tr><td><b>B.Sc. in Electrical & Electronic Engineering</b></td><td>Pabna University of Science & Technology, Bangladesh</td><td align="center">3.24</td><td align="right">2012&nbsp;–&#8288;&nbsp;2016</td></tr>
 </table>
 
 ---
@@ -89,7 +89,7 @@
 
 **Big Data Research Lab**<br>
 Wayne State University<br>
-<sub>PhD&nbsp;Researcher<br>Sep&nbsp;2021&nbsp;–&nbsp;Present</sub>
+<sub>PhD&nbsp;Researcher<br>Sep&nbsp;2021&nbsp;–&#8288;&nbsp;Present</sub>
 
 </td>
 <td valign="top">
@@ -107,7 +107,7 @@ Wayne State University<br>
 
 **NIDS Lab**<br>
 Wayne State University<br>
-<sub>Researcher<br>Sep&nbsp;2024&nbsp;–&nbsp;Present</sub>
+<sub>Researcher<br>Sep&nbsp;2024&nbsp;–&#8288;&nbsp;Present</sub>
 
 </td>
 <td valign="top">
@@ -123,7 +123,7 @@ Wayne State University<br>
 <td valign="top">
 
 **Stevens Institute of Technology**<br>
-<sub>Graduate&nbsp;Research&nbsp;Assistant<br>2020&nbsp;–&nbsp;2021</sub>
+<sub>Graduate&nbsp;Research&nbsp;Assistant<br>2020&nbsp;–&#8288;&nbsp;2021</sub>
 
 </td>
 <td valign="top">
